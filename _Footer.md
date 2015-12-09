@@ -1,0 +1,1 @@
+Katana is licensed. See LICENSE for more information.
