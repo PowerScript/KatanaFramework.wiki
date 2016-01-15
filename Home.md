@@ -5,3 +5,5 @@
 
 * [Installation](https://github.com/RedToor/Katana/wiki/Installation) Documentation.
 * [Structure File](https://github.com/RedToor/Katana/wiki/Structure-file) Documentation.
+* [How-to-use](https://github.com/RedToor/Katana/wiki/How-to-use) Documentation.
+
