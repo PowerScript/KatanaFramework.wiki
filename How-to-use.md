@@ -2,16 +2,16 @@
 
 General Commands:
 
-	update or u             update ktf
-	show modules or showm   show modules installed
-	use      		choise a module
-	show options or sop     show options of module 
-	set 		        set up a parameter
-	run or r		starts module
-	back or b		backing
-	exit or e		exit
-	clear		        clear screen
-		
+	update or u           - update ktf
+	show modules or showm - show modules installed
+	use                   - choise a module
+	show options or sop   - show options of module 
+	set                   - set up a parameter
+	run or r              - starts module
+	back or b             - backing or return to last Location.
+	exit or e             - exit.
+	clear                 - clear screen.
+	save                  - Save Variables.	
 
 #ktf.console
 	
