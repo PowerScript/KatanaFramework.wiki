@@ -1,0 +1,5 @@
+* http://blackarch.org/tools.html
+* http://blog.hackersonlineclub.com/2016/01/katana-framework-for-hackers-and.html
+* http://pax0r.com/staff/tools2016/
+* http://seclist.us/katana-v-0-0-0-6-released-framework-multi-tool-for-hackers-professional-security-and-developers.html
+* http://www.kitploit.com/2015/12/katana-framework-for-hackers.html
