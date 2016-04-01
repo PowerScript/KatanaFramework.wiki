@@ -13,4 +13,4 @@ for install katana framework you have run on kali linux distribution for executi
 
 3) run install file with privilege
 
-`sudo python install.py`
+`sudo python install`
