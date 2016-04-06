@@ -1,3 +1,5 @@
+# Katana has been indexed in :
+
 * http://blackarch.org/tools.html
 * http://blog.hackersonlineclub.com/2016/01/katana-framework-for-hackers-and.html
 * http://pax0r.com/staff/tools2016/
@@ -6,3 +8,8 @@
 * http://sapsi.org/es/2015/12/katana-framework-for-hackers-professional-security-and-developers/
 * http://kali-linuxtr.net/threads/katana-framework-for-hackers-professional-security-and-developers.1004/
 * http://ew2.lookin.at/__efa_20_0_unpxgng.oybtfcbg.pbz/2015/12/katana-framework-for-hackers.html
+* http://www.aqtt.com/articles/OANIN1CR.html
+* http://www.wizardsec.com/herramientas.html
+* http://www.indonesianbacktrack.or.id/forum/thread-6742.html
+* http://3097fca9b1ec8942c4305e550ef1b50a.extratorrent.filespook.com/xiaoxiaoleo/Katana/
+* https://www.youtube.com/v/qIiIJ5_ewTY
