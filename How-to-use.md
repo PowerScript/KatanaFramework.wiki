@@ -14,17 +14,15 @@ General Commands:
 	save                  - Save Variables.	
 
 #ktf.console
-	
-	is file contain a menu of all modules installed, you can surf among them using General commands.
+is file contain a menu of all modules installed, you can surf among them using General commands.
 
 #ktf.run
-
-	for run module diretly with ktf.run
-	if you want use a module without surf much -.-! you can use it
+for run module diretly with ktf.run if you want use a module without surf much -.-! you can use it
 	
-	ktf.run -m category/module 
-
+	.\sudo ktf.run -m category/module 
 	EXAMPLE;	
-
-	ktf.run -m web/whois 
+	.\sudo ktf.run -m web/whois 
  
+#ktf.update
+for update katana just type update or call to ktf.update file.
+![update](https://lh5.googleusercontent.com/-x4TJrYttt88/VwgPGw63rHI/AAAAAAAAARQ/lK9_B_GWiqkzEAas9PSRytEZDQvBd19JQ/w736-h486/Screenshot%2Bfrom%2B2016-04-08%2B01-04-42.png)
