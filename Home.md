@@ -1,9 +1,6 @@
 
-![ktf](https://camo.githubusercontent.com/b27b8592d9961bb27414a9823bc6896a4e8a98c3/687474703a2f2f7765622e616c73612e6f72672f696d616765732f636f6e74656e742f706167656275696c6465722f4b54465f4c6f676f2e6a7067).
-
-### _**Welcome to the Katana wiki!**_
+# **Welcome to the Katana wiki!**
 
 * [Installation](https://github.com/RedToor/Katana/wiki/Installation) Documentation.
-* [Structure File](https://github.com/RedToor/Katana/wiki/Structure-file) Documentation.
 * [How-to-use](https://github.com/RedToor/Katana/wiki/How-to-use) Documentation.
 
