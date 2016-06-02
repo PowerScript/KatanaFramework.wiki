@@ -1,28 +1,37 @@
-![ktf](https://camo.githubusercontent.com/b27b8592d9961bb27414a9823bc6896a4e8a98c3/687474703a2f2f7765622e616c73612e6f72672f696d616765732f636f6e74656e742f706167656275696c6465722f4b54465f4c6f676f2e6a7067).
+Katana Framework use commands for execute specific task as set values or execute functions, the below is table of commands of katana.
 
-General Commands:
+# Commands
+|Command|Quick Command|Description|
+-------|---------|-------|
+show modules|showm|Show modules 
+show options|sop|Show options module
+show full options|sfop|Show full options module
+use|use|Use module 
+getinfo|getinfo	| Show information of module
+set|set	|Change valor of a parameter
+back|back|Backing or return
+run|run|run Module
+update|u|Update framework
+exit|x|Exit of framework
+help|h|Show help
+clear|c|Clear screen
+s::|s::|Save Variable
+x::|x::|Execute System Commands
+f::|f::|Execute Functions
+## Functions
+the function are task of framework where the user can execute in anytime, for execute this task he call with the command `f::`  
 
-	update or u           - update ktf
-	show modules or showm - show modules installed
-	use                   - choise a module
-	show options or sop   - show options of module 
-	set                   - set up a parameter
-	run                   - run module
-	back or b             - backing or return to last Location.
-	exit or e             - exit.
-	clear                 - clear screen.
-	save                  - Save Variables.	
+|Name|Parameters|Description|
+----|----------|-----------|
+get_aps()|Interface, timeout|Scan Access point's
+get_interfaces()|None|Get Network Interfaces
+get_monitors_mode()|None|Get Monitor Interfaces Wireless
+start_monitor()|Interface|Start Monitor Mode in Interface
+get_local_ip()|None|Get local IP
+get_external_ip()|None|Get External IP
+get_gateway()|None|Get Gateway/Router IP
 
-#ktf.console
-is file contain a menu of all modules installed, you can surf among them using General commands.
-
-#ktf.run
-for run module diretly with ktf.run if you want use a module without surf much -.-! you can use it
-	
-	.\sudo ktf.run -m category/module 
-	EXAMPLE;	
-	.\sudo ktf.run -m web/whois 
- 
-#ktf.update
-for update katana just type update or call to ktf.update file.
-![update](https://lh5.googleusercontent.com/-x4TJrYttt88/VwgPGw63rHI/AAAAAAAAARQ/lK9_B_GWiqkzEAas9PSRytEZDQvBd19JQ/w736-h486/Screenshot%2Bfrom%2B2016-04-08%2B01-04-42.png)
+### USE
+     f::Functions(Parameters)   <-->  f::get_aps(mon0,10)
+     f::Functions               <-->  f::get_local_ip
+for more show this type `help` in console.
