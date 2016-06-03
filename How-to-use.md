@@ -1,5 +1,5 @@
+# _**ktf.console**_
 Katana Framework use commands for execute specific task as set values or execute functions, the below is table of commands of katana.
-
 # Commands
 |Command|Quick Command|Description|
 -------|---------|-------|
@@ -34,4 +34,6 @@ get_gateway()|None|Get Gateway/Router IP
 ### USE
      f::Functions(Parameters)   <-->  f::get_aps(mon0,10)
      f::Functions               <-->  f::get_local_ip
-for more show this type `help` in console.
+# _**ktf.run**_
+is a module that allows us to call modules directly without using ktf.console.
+`ktf.run -m Code/name`
