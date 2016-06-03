@@ -1,5 +1,7 @@
 # _**ktf.console**_
-Katana Framework use commands for execute specific task as set values or execute functions, the below is table of commands of katana.
+Katana Framework is the sword a good pentester can put to use, it does this with modules. 
+If the modules have a shorter way of being called (like showm instead of 'show modules'), it is listed in () after the name of the module
+
 # Commands
 |Command|Quick Command|Description|
 -------|---------|-------|
@@ -19,7 +21,9 @@ s::|s::|Save Variable
 x::|x::|Execute System Commands
 f::|f::|Execute Functions
 ## Functions
-the function are task of framework where the user can execute in anytime, for execute this task he call with the command `f::`  
+Functions can be called with 'f::'. They allow the user to do more complex things from within the framework. 
+
+If the function has arguments, they are listed after the().
 
 |Name|Parameters|Description|
 ----|----------|-----------|
@@ -35,5 +39,4 @@ get_gateway()|None|Get Gateway/Router IP
      f::Functions(Parameters)   <-->  f::get_aps(mon0,10)
      f::Functions               <-->  f::get_local_ip
 # _**ktf.run**_
-is a module that allows us to call modules directly without using ktf.console.
-`ktf.run -m Code/name`
+Is a program that allows us to call modules directly without using ktf.console. `ktf.run -m Module`
