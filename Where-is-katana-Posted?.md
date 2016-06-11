@@ -14,4 +14,6 @@
 * http://3097fca9b1ec8942c4305e550ef1b50a.extratorrent.filespook.com/xiaoxiaoleo/Katana/
 * https://www.youtube.com/v/qIiIJ5_ewTY
 * https://recordnotfound.com/Katana-RedToor-13758?mcq_review_success=true
+* https://under-linux.org/content.php?r=9798
+* https://www.youtube.com/watch?v=ow8PW8YCaeA
 * https://www.youtube.com/watch?v=b7yYNNoZyXw
