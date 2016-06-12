@@ -38,5 +38,9 @@ get_gateway()|None|Get Gateway/Router IP
 ### USE
      f::Functions(Parameters)   <-->  f::get_aps(mon0,10)
      f::Functions               <-->  f::get_local_ip
+
 # _**ktf.run**_
 Is a program that allows us to call modules directly without using ktf.console. `ktf.run -m Module`
+
+# _**ktf.tool**_
+suit tool . `ktf.tool -t list` and `ktf.tool -t name -h`
