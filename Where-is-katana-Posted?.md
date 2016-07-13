@@ -20,3 +20,4 @@
 * http://kelvinsecteam.blogspot.com.co/2015/09/katana-una-herramienta-para-auditoria.html
 * https://cybernovanet.wordpress.com/2015/12/02/katana-framework-for-hackers-professional-security-and-developers/
 * http://offensivesec.blogspot.com.co/2016/01/katana-framework-for-hackers.html
+* http://www.aszone.com.br/2015/12/katana-framework-for-hackers-professional-security-and-developers/
