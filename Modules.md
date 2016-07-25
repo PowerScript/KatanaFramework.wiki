@@ -1,3 +1,6 @@
+# Head
+1. [web/cp.finde](https://github.com/PowerScript/KatanaFramework/wiki/Modules#web/cp.finde) (Administrator Panel Finder)
+
 ### web/cp.finder (Administrator Panel Finder)
 
 Administrator Panel finder with Brute Force + Google Dork + Port Scan process
