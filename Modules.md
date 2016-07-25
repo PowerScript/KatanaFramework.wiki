@@ -1,5 +1,5 @@
 # Head
-1. [web/cp.finde](https://github.com/PowerScript/KatanaFramework/wiki/Modules#web/cp.finde) (Administrator Panel Finder)
+1. [web/cp.finde](https://github.com/PowerScript/KatanaFramework/wiki/Modules#webcpfinder-administrator-panel-finder) (Administrator Panel Finder)
 
 ### web/cp.finder (Administrator Panel Finder)
 
