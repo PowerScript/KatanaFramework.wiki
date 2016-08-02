@@ -20,7 +20,7 @@ clear|c|Clear screen
 s::|s::|Save Variable
 x::|x::|Execute System Commands
 f::|f::|Execute Functions
-## Functions
+## f::
 Functions can be called with 'f::'. They allow the user to do more complex things from within the framework. 
 
 If the function has arguments, they are listed after the().
@@ -38,9 +38,20 @@ get_gateway()|None|Get Gateway/Router IP
 ### USE
      f::Functions(Parameters)   <-->  f::get_aps(mon0,10)
      f::Functions               <-->  f::get_local_ip
+## x::
+Execute System Commands
+
+### USE
+     x::ls -a
 
 # _**ktf.run**_
 Is a program that allows us to call modules directly without using ktf.console. `ktf.run -m Module`
 
 # _**ktf.tool**_
 suit tool . `ktf.tool -t list` and `ktf.tool -t name -h`
+
+# _**ktf.ktf**_
+script for import modules
+
+### USE
+     ktf.ktf -import--module "path/script"
