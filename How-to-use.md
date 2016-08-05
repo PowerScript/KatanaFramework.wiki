@@ -1,3 +1,10 @@
+# Links
+
+* [ktf.console](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfconsole) File
+* [ktf.run](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfrun) File
+* [ktf.tool](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfrun) File
+* [ktf.ktf](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfktf) File
+
 # _**ktf.console**_
 Katana Framework is the sword a good pentester can put to use, it does this with modules. 
 If the modules have a shorter way of being called (like showm instead of 'show modules'), it is listed in () after the name of the module
@@ -45,13 +52,20 @@ Execute System Commands
      x::ls -a
 
 # _**ktf.run**_
-Is a program that allows us to call modules directly without using ktf.console. `ktf.run -m Module`
+Is a program that allows us to call modules directly without using ktf.console. `ktf.run -m codename`
 
 # _**ktf.tool**_
 suit tool . `ktf.tool -t list` and `ktf.tool -t name -h`
 
 # _**ktf.ktf**_
-script for import modules
+suit setting and internal tools for import, export, etc.
 
 ### USE
-     ktf.ktf -import--module "path/script"
+* Import Local Modules
+
+    ` ktf.ktf -import--module "path/script"`
+
+* Import Remote Modules ([Remote repository](https://github.com/PowerScript/rmfktf))
+
+     `ktf.ktf -import--module-remote "codename"`
+ 
