@@ -21,3 +21,4 @@
 * https://cybernovanet.wordpress.com/2015/12/02/katana-framework-for-hackers-professional-security-and-developers/
 * http://offensivesec.blogspot.com.co/2016/01/katana-framework-for-hackers.html
 * http://www.aszone.com.br/2015/12/katana-framework-for-hackers-professional-security-and-developers/
+* http://www.inputoutput.zone/index.php?PHPSESSID=0p9ed9a1m171gdu44m0q5k7hi6&page=Analisi-forense-exif-data-scan-katana-framework-linux
