@@ -63,9 +63,9 @@ suit setting and internal tools for import, export, etc.
 ### USE
 * Import Local Modules
 
-    ` ktf.ktf -import--module "path/script"`
+    ` ktf.ktf -i--module "path/script"` (without .py extention)
 
 * Import Remote Modules ([Remote repository](https://github.com/PowerScript/rmfktf))
 
-     `ktf.ktf -import--module-remote "codename"`
+     `ktf.ktf -i--module-remote "codename"`
  
