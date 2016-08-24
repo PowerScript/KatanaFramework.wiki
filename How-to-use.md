@@ -22,6 +22,7 @@ back|back|Backing or return
 run|run|run Module
 update|u|Update framework
 exit|x|Exit of framework
+invoke||Open a module in one new console 
 help|h|Show help
 clear|c|Clear screen
 s::|s::|Save Variable
