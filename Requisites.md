@@ -9,6 +9,7 @@ For use Katana Framework is necessary have installed the following projects, thi
 * dhcpd
 * hostapd
 * ettercap
+* xterm
 
 Libraries
 
