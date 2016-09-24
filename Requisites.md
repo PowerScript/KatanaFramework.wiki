@@ -10,9 +10,4 @@ For use Katana Framework is necessary have installed the following projects, thi
 * hostapd
 * ettercap
 * xterm
-
-Libraries
-
-* scapy (Included in katana)
-* dnslib (Included in katana)
-* IPy (Included in katana)
+* default-jre
