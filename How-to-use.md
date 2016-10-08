@@ -24,6 +24,7 @@ update|u|Update framework
 exit|x|Exit of framework
 invoke||Open a module in one new console 
 help|h|Show help
+session||Session command
 clear|c|Clear screen
 s::|s::|Save Variable
 x::|x::|Execute System Commands
