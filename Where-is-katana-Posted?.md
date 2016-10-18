@@ -21,3 +21,4 @@
 * http://www.inputoutput.zone/index.php?PHPSESSID=0p9ed9a1m171gdu44m0q5k7hi6&page=Analisi-forense-exif-data-scan-katana-framework-linux
 * http://thechandrakant.com/2016/01/26/katana-framework-for-hackers-and-professional-security-researchers/
 * http://www.toolwar.com/2016/08/katana-penetration-testing-framework.html
+* https://howucan.gr/scripts-tools/1003-katanaframework-the-new-hacking-framework-sniffing-network-attacks-tools-explotation-clients
