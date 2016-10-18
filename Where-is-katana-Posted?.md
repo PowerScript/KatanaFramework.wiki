@@ -1,5 +1,3 @@
-# Katana has been indexed in :
-
 * http://blackarch.org/tools.html
 * http://blog.hackersonlineclub.com/2016/01/katana-framework-for-hackers-and.html
 * http://pax0r.com/staff/tools2016/
