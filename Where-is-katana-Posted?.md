@@ -1,7 +1,7 @@
 * http://blackarch.org/tools.html
 * http://blog.hackersonlineclub.com/2016/01/katana-framework-for-hackers-and.html
 * http://pax0r.com/staff/tools2016/
-* http://seclist.us/katana-v-0-0-0-6-released-framework-multi-tool-for-hackers-professional-security-and-developers.html
+* http://seclist.us/katana-framework-build-v0065-the-hacking-framework.html
 * http://www.kitploit.com/2015/12/katana-framework-for-hackers.html
 * http://sapsi.org/es/2015/12/katana-framework-for-hackers-professional-security-and-developers/
 * http://kali-linuxtr.net/threads/katana-framework-for-hackers-professional-security-and-developers.1004/
@@ -21,4 +21,3 @@
 * http://www.toolwar.com/2016/08/katana-penetration-testing-framework.html
 * https://howucan.gr/scripts-tools/1003-katanaframework-the-new-hacking-framework-sniffing-network-attacks-tools-explotation-clients
 * http://www.soumaislinux.com.br/noticias/1560/framework-para-hackers-profissionais-de-seguranca-e-desenvolvedores-conheca-o-katana
-* https://under-linux.org/content.php?r=9798
