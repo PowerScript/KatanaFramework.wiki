@@ -21,3 +21,5 @@
 * http://www.toolwar.com/2016/08/katana-penetration-testing-framework.html
 * https://howucan.gr/scripts-tools/1003-katanaframework-the-new-hacking-framework-sniffing-network-attacks-tools-explotation-clients
 * http://www.soumaislinux.com.br/noticias/1560/framework-para-hackers-profissionais-de-seguranca-e-desenvolvedores-conheca-o-katana
+* http://noticiasseguridad.com/hacking-incidentes/katana-conoce-este-framework-para-realizar-pentesting-en-sistemas/
+* http://www.redeszone.net/2016/10/29/katana-conoce-este-framework-realizar-pentesting-sistemas/
