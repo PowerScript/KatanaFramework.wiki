@@ -6,6 +6,7 @@
 * http://sapsi.org/es/2015/12/katana-framework-for-hackers-professional-security-and-developers/
 * http://kali-linuxtr.net/threads/katana-framework-for-hackers-professional-security-and-developers.1004/
 * http://ew2.lookin.at/__efa_20_0_unpxgng.oybtfcbg.pbz/2015/12/katana-framework-for-hackers.html
+* https://www.cybrary.it/0p3n/katana-framework-hackers-choice/
 * http://www.aqtt.com/articles/OANIN1CR.html
 * http://www.wizardsec.com/herramientas.html
 * http://www.indonesianbacktrack.or.id/forum/thread-6742.html
