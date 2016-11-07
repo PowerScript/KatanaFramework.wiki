@@ -25,3 +25,4 @@
 * http://noticiasseguridad.com/hacking-incidentes/katana-conoce-este-framework-para-realizar-pentesting-en-sistemas/
 * http://www.redeszone.net/2016/10/29/katana-conoce-este-framework-realizar-pentesting-sistemas/
 * http://www.hackjungle.com/news/katana-framework-hackers-choice-for-pentesters
+* https://codeby.net/bezopasnost/frejmvork-katana/
