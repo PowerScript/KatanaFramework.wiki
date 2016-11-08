@@ -62,9 +62,6 @@ suit tool . `ktf.tool -t list` and `ktf.tool -t name -h`
 # _**ktf.ktf**_
 suit setting and internal tools for import, export, etc.
 
-# _**ktf.gui**_
-Katana Graphical user interface.
-
 ### USE
 * Import Local Modules
 
@@ -73,4 +70,6 @@ Katana Graphical user interface.
 * Import Remote Modules ([Remote repository](https://github.com/PowerScript/rmfktf))
 
      `ktf.ktf -i--module-remote "codename"`
- 
+
+# _**ktf.gui**_
+Katana Graphical user interface.
