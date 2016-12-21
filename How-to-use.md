@@ -4,6 +4,7 @@
 * [ktf.run](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfrun) File
 * [ktf.tool](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfrun) File
 * [ktf.ktf](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfktf) File
+* [ktf.update](https://github.com/PowerScript/KatanaFramework/wiki/How-to-use#ktfupdate) File
 
 # _**ktf.console**_
 Katana Framework is the sword a good pentester can put to use, it does this with modules. 
@@ -55,6 +56,9 @@ Execute System Commands
 
 # _**ktf.run**_
 Is a program that allows us to call modules directly without using ktf.console. `ktf.run -m codename`
+
+# _**ktf.update**_
+update framework, use `-f` to force update.
 
 # _**ktf.tool**_
 suit tool . `ktf.tool -t list` and `ktf.tool -t name -h`
