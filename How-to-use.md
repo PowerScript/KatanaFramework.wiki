@@ -69,11 +69,11 @@ suit setting and internal tools for import, export, etc.
 ### USE
 * Import Local Modules
 
-    ` ktf.ktf -i--module "path/script"` (without .py extention)
+    ` ktf.ktf --import-module --path MODULE_PATH`
 
 * Import Remote Modules ([Remote repository](https://github.com/PowerScript/rmfktf))
 
-     `ktf.ktf -i--module-remote "codename"`
+     `ktf.ktf --import-remote-module --path URL`
 
 # _**ktf.gui**_
 Katana Graphical user interface.
