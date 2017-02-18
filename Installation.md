@@ -1,10 +1,10 @@
 for install katana framework you have run on kali linux distribution for execution without problems, is important update and upgrade your system before of install. 
 
-1) Clone the project with command "git" 
+1) Clone the project with "git" command 
 
 `git clone https://github.com/PowerScript/KatanaFramework`
 
-2) move to folder project with command "cd"
+2) move to folder project with "cd" command 
 
 `cd KatanaFramework`
 
