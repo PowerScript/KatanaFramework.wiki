@@ -62,5 +62,8 @@ Example:
 
 for default parameter you can use any variable defined [here.](https://github.com/PowerScript/KatanaFramework/blob/master/core/Default.py)
 
-4. Coded you module use the init.var['parameter-name']. Example: print init.var['parameter1'] if you need use libraries you must add the library session.
+4. Coded you module use the init.var['parameter-name']. Example: print init.var['parameter1']
+ 
+if you need use libraries you must add the library session also you can use [APIs](https://github.com/PowerScript/KatanaFramework/wiki/APIs).
+
 5. Import the module use `ktf.ktf --import-module path_the_filename.py`
