@@ -1,9 +1,8 @@
-For use Katana Framework is necessary have installed the following projects, this project is installed in distributions as kali or wifiway, if you can build in other system, install the below projects. runing _dependencies_ file.
+To use Katana Framework you need to have installed the following projects, some projects are already installed in distributions like kali or wifiway, you can build in another system, installing the below projects. Runing _dependencies_ file.
 
 * nmap
 * aircrack-ng
 * arpspoof
-* apache2
 * mysql
 * ssh
 * dhcpd
