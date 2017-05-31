@@ -44,7 +44,7 @@
 
 `
 
-the modules in Katana have a structure and they must follow certain rules, for create a new module follow the begin steps:
+to create a new module follow the begin steps:
 
 1. Copy the template into a empy file named with .py extention
 2. Edit the information session with your data where
@@ -60,10 +60,10 @@ Example:
 
     'parameter1':["8070"            ,True  ,'ShortDescription']
 
-for default parameter you can use any variable defined [here.](https://github.com/PowerScript/KatanaFramework/blob/master/core/Default.py)
+by default parameter you can use any variable defined [here.](https://github.com/PowerScript/KatanaFramework/blob/master/core/Default.py)
 
 4. Coded you module use the init.var['parameter-name']. Example: print init.var['parameter1']
  
-if you need use libraries you must add the library session also you can use [APIs](https://github.com/PowerScript/KatanaFramework/wiki/APIs).
+if you need use libraries, you must add the library session also you can use [APIs](https://github.com/PowerScript/KatanaFramework/wiki/APIs).
 
 5. Import the module use `ktf.ktf --import-module path_the_filename.py`
